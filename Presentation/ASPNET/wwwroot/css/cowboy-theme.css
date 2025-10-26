@@ -1,0 +1,351 @@
+/* Cowboy Theme Variables - Modern Western Palette */
+:root {
+    --primary: #8B4513;    /* Saddle Brown - Main brand color */
+    --secondary: #D2691E;  /* Chocolate - Secondary actions */
+    --accent: #CD853F;     /* Peru - Accent color for highlights */
+    --dark: #2F1B0A;       /* Dark Sienna - For text and dark elements */
+    --light: #F5DEB3;      /* Wheat - Light background and highlights */
+    --success: #556B2F;    /* Dark Olive Green - Success states */
+    --info: #4682B4;       /* Steel Blue - Informational elements */
+    --warning: #DAA520;    /* Goldenrod - Warning states */
+    --danger: #8B0000;     /* Dark Red - Error/danger states */
+}
+
+/* Main Navigation */
+.main-header {
+    background: linear-gradient(135deg, var(--dark), #4A2F1A) !important;
+    border-bottom: 2px solid var(--accent) !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-nav .nav-link {
+    color: var(--light) !important;
+    font-weight: 500;
+    padding: 0.75rem 1.25rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #FFD700 !important; /* Gold on hover */
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Buttons */
+/* Buttons */
+.btn {
+    border-radius: 4px;
+    font-weight: 500;
+    padding: 0.5rem 1.25rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: white !important;
+    background: linear-gradient(135deg, var(--primary), #A0522D) !important;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #A0522D, var(--primary)) !important;
+    border-color: var(--dark) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-outline-primary {
+    color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    background: transparent;
+}
+
+.btn-outline-primary:hover {
+    background: linear-gradient(135deg, var(--primary), #A0522D) !important;
+    color: white !important;
+    border-color: var(--primary) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Sidebar */
+.sidebar {
+    background: linear-gradient(180deg, #3E2723, #5D4037);
+    border-right: 1px solid var(--accent);
+    color: white;
+}
+
+.nav-sidebar .nav-link {
+    color: var(--light);
+    padding: 0.75rem 1.5rem;
+    margin: 0.25rem 0.5rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.nav-sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #FFD700; /* Gold on hover */
+    transform: translateX(5px);
+}
+
+.nav-sidebar .nav-link.active {
+    background: linear-gradient(90deg, var(--primary), #A0522D);
+    color: white;
+    font-weight: 600;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Cards */
+.card {
+    border: 1px solid rgba(139, 69, 19, 0.2);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--dark), #4A2F1A);
+    color: white;
+    border-bottom: 2px solid var(--accent);
+    padding: 1rem 1.25rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Tables */
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: linear-gradient(135deg, var(--primary), #A0522D);
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table thead th {
+    border: none;
+    padding: 1rem;
+    font-weight: 600;
+}
+
+.table tbody tr {
+    transition: all 0.2s ease;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(139, 69, 19, 0.1);
+    transform: scale(1.01);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Form Controls */
+.form-control {
+    border: 1px solid rgba(139, 69, 19, 0.3);
+    border-radius: 4px;
+    padding: 0.5rem 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.25rem rgba(139, 69, 19, 0.25);
+}
+
+.custom-control-input:checked ~ .custom-control-label::before {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* Custom form elements */
+.select2-container--default .select2-selection--single {
+    border: 1px solid rgba(139, 69, 19, 0.3);
+    border-radius: 4px;
+    height: 38px;
+}
+
+.select2-container--default .select2-selection--single:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.25rem rgba(139, 69, 19, 0.25);
+}
+
+/* Alerts */
+.alert {
+    border: none;
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+}
+
+.alert-success {
+    background-color: rgba(85, 107, 47, 0.15);
+    color: var(--success);
+    border-left: 4px solid var(--success);
+}
+
+.alert-info {
+    background-color: rgba(70, 130, 180, 0.15);
+    color: var(--info);
+    border-left: 4px solid var(--info);
+}
+
+.alert-warning {
+    background-color: rgba(218, 165, 32, 0.15);
+    color: var(--warning);
+    border-left: 4px solid var(--warning);
+}
+
+.alert-danger {
+    background-color: rgba(139, 0, 0, 0.15);
+    color: var(--danger);
+    border-left: 4px solid var(--danger);
+}
+
+/* Badges */
+.badge {
+    padding: 0.4em 0.8em;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.badge-primary {
+    background-color: var(--primary);
+}
+
+.badge-secondary {
+    background-color: var(--secondary);
+}
+
+/* Tabs */
+.nav-tabs {
+    border-bottom: 2px solid rgba(139, 69, 19, 0.2);
+}
+
+.nav-tabs .nav-link {
+    color: var(--dark);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link:hover {
+    border: none;
+    color: var(--primary);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--primary);
+    font-weight: 600;
+    border-bottom: 3px solid var(--primary);
+    background: transparent;
+}
+
+/* Pagination */
+.pagination .page-link {
+    color: var(--primary);
+    border: 1px solid rgba(139, 69, 19, 0.2);
+    margin: 0 3px;
+    border-radius: 4px !important;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.pagination .page-link:hover {
+    background-color: rgba(139, 69, 19, 0.1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #A0522D;
+}
+
+/* Alerts */
+.alert-primary {
+    background-color: var(--light);
+    border-color: var(--primary);
+    color: var(--dark);
+}
+
+/* Badges */
+.badge-primary {
+    background-color: var(--primary);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--accent);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* Footer */
+.main-footer {
+    background-color: var(--dark);
+    color: var(--light);
+    border-top: 1px solid var(--accent);
+}
+
+/* Custom Background */
+.content-wrapper {
+    background-color: #f8f5f2;
+}
+
+/* Hover Effects */
+.hover-shadow:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--light);
+    }
+}

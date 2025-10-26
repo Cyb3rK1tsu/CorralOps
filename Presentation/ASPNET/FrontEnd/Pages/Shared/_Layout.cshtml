@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>CorralOps - Warehouse & Inventory Management System</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="~/coralopstab.ico" type="image/x-icon">
+    <link rel="icon" href="~/coralopsicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="~/coralopsicon.png">
+
+    @await Html.PartialAsync("__css")
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+
+<body>
+    @RenderBody()
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>

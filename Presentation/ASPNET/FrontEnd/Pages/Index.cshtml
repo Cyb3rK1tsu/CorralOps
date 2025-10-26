@@ -1,0 +1,63 @@
+﻿@page
+@{
+    Layout = null; // Use a null layout to have a completely custom page
+    ViewData["Title"] = "Welcome";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/lib/fontawesome-free/css/all.min.css">
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #2a2f34; /* Dark background from image */
+            color: #ccc;
+            font-family: Arial, sans-serif;
+        }
+
+        .lock-container {
+            text-align: center;
+        }
+
+        .logo-img {
+            max-width: 300px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .lock-icon-wrapper {
+            display: inline-block;
+            padding: 20px;
+            border: 2px solid #f0ad4e; /* Yellow border from image */
+            border-radius: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .lock-icon-wrapper:hover {
+            background-color: #3a3f44;
+        }
+        
+        .lock-icon {
+            font-size: 3em;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lock-container">
+    <img src="~/coralopsicon.png" alt="CorralOps Logo" class="logo-img" />
+        <a asp-page="/Accounts/Login" class="lock-icon-wrapper">
+            <i class="fas fa-lock lock-icon"></i>
+        </a>
+    </div>
+
+</body>
+</html>
+
